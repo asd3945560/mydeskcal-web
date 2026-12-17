@@ -1,0 +1,7 @@
+{
+  "version": "3.2.3",
+  "notes": "듀얼 모니터·화면 배율 변경·바탕화면 고정 환경에서 달력 창이 안 보이던 현상 완전 해결\n기존 단일 실행(.exe) 사용자도 설치형(Inno Setup)으로 자동 전환 지원\n안드로이드 모바일 앱 2단계 QR 설치 팝업 및 실시간 동기화 연동 지원",
+  "sha256": "0ac159a737e651a2b6f0f0d2b6f047ec112f8e36192fe0db1d7cb246090e4941",
+  "installer_url": "https://github.com/asd3945560/mydeskcal-web/releases/latest/download/DesktopCalendarSetup.exe",
+  "installer_sha256": "44c0c77709eae77673b5956e9faa29b65830e913dbf721197e9d69263ee6a8c3"
+}
