@@ -22,10 +22,11 @@
       </a>
       <nav class="nav" aria-label="주요 메뉴">
         <a href="/" aria-current="page">홈</a>
+        <a href="#mobile-install">모바일 설치</a>
         <a href="#screenshots">미리보기</a>
         <a href="#features">주요 기능</a>
-        <a href="#google-api">권한 안내</a>
-        <a href="/privacy">개인정보처리방침 (Privacy)</a>
+        <a href="#google-api">권한·저장 안내</a>
+        <a href="/privacy">개인정보처리방침</a>
       </nav>
     </div>
   </header>
@@ -41,7 +42,10 @@
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://github.com/asd3945560/mydeskcal-web/releases/latest/download/DesktopCalendarSetup.exe">
-            Windows PC 설치 파일 다운로드 (v3.2.8)
+            Windows PC 설치 파일 다운로드 (v3.2.9)
+          </a>
+          <a class="btn btn-android" href="#mobile-install">
+            Android 모바일 앱 설치 (베타 테스트)
           </a>
           <a class="btn btn-secondary" href="/privacy">
             개인정보처리방침 (Privacy Policy)
@@ -50,6 +54,52 @@
         <div class="hero-visual">
           <img src="/feature.png" alt="바탕화면 달력 — 구글 캘린더·할일·드라이브 실시간 동기화, 월간 홈 위젯, 시간별 날씨·미세먼지, NEIS 학교 급식, 한국 음력" width="1024" height="500" fetchpriority="high">
         </div>
+      </div>
+    </section>
+
+    <section id="mobile-install" class="section">
+      <div class="container">
+        <article class="card mobile-install-card">
+          <div class="mobile-install-head">
+            <span class="hero-badge">Android 모바일 앱 · Google Play 비공개 테스트 참여 안내</span>
+            <h2 class="section-title">Android 모바일 앱 설치 방법 (2단계)</h2>
+            <p class="mobile-install-desc">
+              현재 Google Play 정식 출시 심사를 위한 비공개 테스트를 진행 중입니다.
+              아래 <strong>1단계 → 2단계</strong> 순서대로 진행하시면 Play 스토어에서 바로 설치하실 수 있으며,
+              정식 출시 이후에는 Play 스토어에서 바로 설치할 수 있도록 1단계 링크로 전환될 예정입니다.
+            </p>
+          </div>
+          <div class="install-steps-grid">
+            <div class="step-card">
+              <span class="step-num">STEP 1</span>
+              <h3>테스터 그룹 가입</h3>
+              <p>
+                스마트폰 Google Play 스토어에 로그인된 <strong>구글 계정</strong>으로 테스터 그룹에 가입합니다.
+                별도 승인 대기 없이 즉시 가입됩니다.
+              </p>
+              <a class="btn btn-secondary step-btn" href="https://groups.google.com/g/mydeskcal-testers" target="_blank" rel="noopener noreferrer">
+                1단계: 테스터 그룹 가입하기 →
+              </a>
+            </div>
+            <div class="step-card">
+              <span class="step-num">STEP 2</span>
+              <h3>Google Play에서 테스트 참여 &amp; 설치</h3>
+              <p>
+                그룹 가입 후 아래 링크에서 <strong>[테스터가 되기]</strong>를 누르고
+                Google Play 스토어에서 <strong>바탕화면 달력</strong> 앱을 설치합니다.
+              </p>
+              <a class="btn btn-android step-btn" href="https://play.google.com/apps/testing/com.desktopcalendar.desktop_calendar_mobile" target="_blank" rel="noopener noreferrer">
+                2단계: Google Play에서 앱 설치하기 →
+              </a>
+            </div>
+          </div>
+          <div class="callout install-tips">
+            <strong>설치 안내 팁:</strong>
+            그룹 가입 직후 Google Play 권한 반영에 <strong>2~10분 정도</strong> 걸릴 수 있습니다.
+            설치 화면이 바로 열리지 않을 때는 3~5분 뒤 <strong>Play 스토어 앱을 완전히 닫았다가 다시 연 뒤</strong> 2단계 버튼을 눌러 주세요.
+            (Play 스토어 우측 상단 계정이 1단계에서 가입한 구글 계정과 동일한지 꼭 확인해 주세요.)
+          </div>
+        </article>
       </div>
     </section>
 
@@ -184,10 +234,10 @@
             </p>
           </article>
           <article class="card">
-            <h3>서버 없는 안전한 직접 통신</h3>
+            <h3>구글 드라이브 첨부파일 연동</h3>
             <p>
-              별도의 개발자 외부 서버를 거치지 않고 사용자 기기와 Google 서버 간에만
-              암호화(HTTPS) 통신하여 개인정보를 안전하게 보호합니다.
+              일정에 파일이나 폴더를 첨부하면 별도 외부 서버가 아닌 사용자 본인의 Google Drive
+              <strong>내 드라이브 &gt; 바탕화면 달력 첨부파일</strong> 폴더에 안전하게 저장·동기화됩니다.
             </p>
           </article>
         </div>
@@ -227,9 +277,15 @@
             </li>
             <li>
               <code>https://www.googleapis.com/auth/drive.file</code> <em>(선택 기능)</em> :
-              사용자가 일정에 직접 선택한 첨부파일을 본인의 Google Drive에 업로드하고 연결할 때만 사용됩니다.
+              사용자가 일정에 직접 선택한 첨부파일을 본인의 Google Drive(<strong>내 드라이브 &gt; 바탕화면 달력 첨부파일</strong> 폴더)에 업로드하고 연결할 때만 사용됩니다.
             </li>
           </ul>
+          <div class="callout">
+            <strong>📁 첨부파일 저장 위치 안내:</strong>
+            PC 및 모바일 앱에서 일정에 첨부한 모든 파일은 개발자 서버가 아닌
+            사용자 본인 Google 계정의 <strong>내 드라이브 &gt; 바탕화면 달력 첨부파일</strong> 폴더에 저장됩니다.
+            Google 드라이브에서 언제든 직접 확인·관리·삭제하실 수 있습니다.
+          </div>
           <p>
             사용자의 데이터는 오직 사용자 본인의 기기(PC/모바일)와 Google 서버 간에만 직접 통신하며,
             개발자의 외부 서버나 제3자에게 절대 전송·저장·공유되지 않습니다.
@@ -250,7 +306,8 @@
               </li>
               <li>
                 <code>https://www.googleapis.com/auth/drive.file</code> <em>(optional)</em> — solely to upload
-                and link files explicitly selected by the user as event attachments in their own Google Drive.
+                and link files explicitly selected by the user as event attachments into their own Google Drive folder
+                (<strong>My Drive &gt; 바탕화면 달력 첨부파일</strong>).
               </li>
             </ul>
             <p>
@@ -273,7 +330,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong>바탕화면 달력 (Desktop Calendar)</strong> · 개발자 문의:
+        <strong>바탕화면 달력 (Desktop Calendar)</strong> · 제작: <strong>우진쌤</strong> · 문의:
         <a href="mailto:asd3945560@gmail.com">asd3945560@gmail.com</a>
       </div>
       <div class="footer-links">

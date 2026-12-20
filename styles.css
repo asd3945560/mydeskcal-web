@@ -207,6 +207,85 @@ a:hover {
   color: var(--accent);
 }
 
+.btn-android {
+  background: #16a34a;
+  color: #ffffff;
+}
+
+.btn-android:hover {
+  background: #15803d;
+  color: #ffffff;
+}
+
+/* Mobile Beta Install Section */
+.mobile-install-card {
+  border-color: color-mix(in srgb, #16a34a 32%, var(--border));
+}
+
+.mobile-install-head .section-title {
+  margin-bottom: 10px;
+}
+
+.mobile-install-desc {
+  margin: 0 0 20px;
+  color: var(--text-muted);
+  font-size: 0.96rem;
+}
+
+.install-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.step-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 14px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+}
+
+.step-num {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  margin-bottom: 10px;
+}
+
+.step-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+}
+
+.step-card p {
+  margin: 0 0 16px;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  flex: 1;
+}
+
+.step-btn {
+  width: 100%;
+}
+
+.install-tips {
+  margin-top: 16px;
+}
+
+@media (max-width: 720px) {
+  .install-steps-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Hero Banner & Screenshot Gallery */
 .hero-visual {
   max-width: 780px;
