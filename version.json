@@ -1,7 +1,7 @@
 {
-  "version": "3.2.13",
-  "notes": "일정(캘린더) ↔ 할일(Tasks) 전환 시 입력창 UI가 직관적으로 바뀌도록 개선 (파랑/초록 테마, 마감일 단일화, 단일 시각, 첨부·반복 숨김, 문구 변경)\n할일(Google Tasks)을 일정(구글 캘린더)으로 수정·전환 시 변경되지 않던 오류 수정\n일정 입력/보기 창 등 업무 창 유지 · ⚙ 설정/우클릭/트레이 메뉴만 외부 클릭 시 즉시 닫힘 지원",
+  "version": "3.2.14",
+  "notes": "화면 테마 · 색상 커스텀 추가 (설정 → 🎨 화면 테마 · 색상 커스텀: 다크/화이트/크림/네이비/포레스트 프리셋 + 배경색 직접 선택 · 밝은 배경 자동 고대비 전환)\n구글 캘린더 공식 11색 전체 팔레트 지원 (빨강·주황·노랑·초록·민트·하늘·파랑·라벤더·보라·분홍·회색 양방향 동기화)\n일반 일정 기본색 · 할일(Tasks) 기본색 자유 커스텀 및 구글 캘린더별 고유색 자동 반영 옵션 추가\n일정(캘린더) ↔ 할일(Tasks) 입력창 UI 분기 및 할일→일정 전환 동기화 지원",
   "sha256": "0ac159a737e651a2b6f0f0d2b6f047ec112f8e36192fe0db1d7cb246090e4941",
   "installer_url": "https://github.com/asd3945560/mydeskcal-web/releases/latest/download/DesktopCalendarSetup.exe",
-  "installer_sha256": "3cf53041a405b7e85b5bf87c9ff02d0ed24c4aa7fce4609d2e6535610d6af523"
+  "installer_sha256": "6ba583b99f210ecf2807d3e20b1ede5f5e2b4962ad38630b5dc56201b1e7ed17"
 }
