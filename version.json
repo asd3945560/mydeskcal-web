@@ -1,7 +1,7 @@
 {
-  "version": "3.2.12",
-  "notes": "할일(Google Tasks)을 일정(구글 캘린더)으로 수정·전환 시 변경되지 않던 오류 수정\n할일 ↔ 일정 전환 시 구글 캘린더에 먼저 안전하게 생성한 뒤 기존 항목을 정리하도록 동기화 안정성 강화\n일정 입력/보기 창 등 업무 창 유지 · ⚙ 설정/우클릭/트레이 메뉴만 외부 클릭 시 즉시 닫힘 지원",
+  "version": "3.2.13",
+  "notes": "일정(캘린더) ↔ 할일(Tasks) 전환 시 입력창 UI가 직관적으로 바뀌도록 개선 (파랑/초록 테마, 마감일 단일화, 단일 시각, 첨부·반복 숨김, 문구 변경)\n할일(Google Tasks)을 일정(구글 캘린더)으로 수정·전환 시 변경되지 않던 오류 수정\n일정 입력/보기 창 등 업무 창 유지 · ⚙ 설정/우클릭/트레이 메뉴만 외부 클릭 시 즉시 닫힘 지원",
   "sha256": "0ac159a737e651a2b6f0f0d2b6f047ec112f8e36192fe0db1d7cb246090e4941",
   "installer_url": "https://github.com/asd3945560/mydeskcal-web/releases/latest/download/DesktopCalendarSetup.exe",
-  "installer_sha256": "9a46736d0aef31dde57b9e449b74221fb2c9ccc84bf9375f06a0fe7a18892f33"
+  "installer_sha256": "3cf53041a405b7e85b5bf87c9ff02d0ed24c4aa7fce4609d2e6535610d6af523"
 }
