@@ -1,7 +1,7 @@
 {
-  "version": "3.3.3",
-  "notes": "할일(Google Tasks) 색상·시각·D-Day·알람을 Google Calendar/Tasks 호환 비가시 메타로 저장해 PC ↔ 모바일 앱 간 양방향 실시간 동기화 지원\n일정 추가·수정 창 어디에나(글 입력칸 포함) 파일·폴더를 바로 드래그앤드롭하여 첨부할 수 있도록 개선 (드래그 안내 오버레이 · 첨부 예정 목록 표시 · 개별 열기/제거 버튼 지원)\n오늘 날짜 기본 표시를 '빨간 테두리만'(날짜 숫자는 일반 색상 유지)으로 깔끔하게 정리하고, 설정(화면 표시 · 화면 테마 커스텀)에서 '오늘 날짜 원형 배지 표시'를 선택할 수 있도록 개선",
+  "version": "3.3.4",
+  "notes": "달력 화면이 미세하게 떨리거나 깜빡이던 현상 완전 해결 (날짜 칸 스크롤바 폭 고정·투명 핸들 적용, 줄바꿈 높이 오탐 제거, 상단 '연·월' 제목 잘림·흔들림 방지, 순서 변경·네트워크 순단 시 불필요한 전체 재그리기 차단)\n할일(Google Tasks) 색상·시각·D-Day·알람을 Google Calendar/Tasks 호환 비가시 메타로 저장해 PC ↔ 모바일 앱 간 양방향 실시간 동기화 지원\n일정 추가·수정 창 어디에나(글 입력칸 포함) 파일·폴더를 바로 드래그앤드롭하여 첨부할 수 있도록 개선 (드래그 안내 오버레이 · 첨부 예정 목록 표시 · 개별 열기/제거 버튼 지원)",
   "sha256": "0ac159a737e651a2b6f0f0d2b6f047ec112f8e36192fe0db1d7cb246090e4941",
   "installer_url": "https://github.com/asd3945560/mydeskcal-web/releases/latest/download/DesktopCalendarSetup.exe",
-  "installer_sha256": "217f023c4e9614644592df5eac1ff7adf94c16ece0817f8090bc95a83ee0a85b"
+  "installer_sha256": "abc7f2b296ddc6a4208f8cf7a5fff466edf9ec0ffc2c19060a2aea874cfff6e0"
 }
