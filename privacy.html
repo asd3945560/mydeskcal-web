@@ -31,7 +31,7 @@
         <p class="appname">바탕화면 달력 (Desktop Calendar)</p>
         <h1>개인정보처리방침 <span class="nb">(Privacy Policy)</span></h1>
         <p class="lead">일정과 파일은 내 기기와 Google 서버 사이에서만 오갑니다. 개발자는 볼 수 없습니다.</p>
-        <p class="note">최종 수정일: 2026년 12월 21일 · Last Updated: December 21, 2026</p>
+        <p class="note">최종 수정일: 2026년 12월 27일 · Last Updated: December 27, 2026</p>
         <div class="acts">
           <a class="btn sub" href="#ko">한국어 전문</a>
           <a class="btn sub" href="#en" lang="en">Read in English</a>
@@ -104,20 +104,24 @@
               개발자나 제3자에게 절대 판매, 전송, 저장 또는 공유하지 않습니다.
             </p>
             <p>
-              (날씨·미세먼지 및 학교 급식 조회 기능 사용 시에는 개인 계정 정보 없이 사용자가 설정한 지역 좌표 또는 학교명만
-              각각 Open-Meteo / 나이스(NEIS) 공공 API로 전송됩니다.)
+              날씨·급식·공휴일 등 부가 기능은 아래 정보만 외부 서비스로 보내며, Google 계정 정보, 일정, 할 일, 첨부파일은 포함하지 않습니다. 인터넷 통신의 특성상 접속 IP 주소는 각 서비스에 전달됩니다.
             </p>
+            <ul>
+              <li>날씨·미세먼지: 설정한 지역의 좌표 → Open-Meteo</li>
+              <li>지역 검색: 입력한 검색어 → OpenStreetMap(Nominatim), Open-Meteo</li>
+              <li>학교 검색·급식: 학교명 또는 학교 코드 → 나이스(NEIS)</li>
+              <li>공휴일: 조회할 연도와 월 → 공공데이터포털</li>
+              <li>새 버전 확인: 개인정보 없이 mydeskcal.xyz, GitHub 또는 Google Drive의 버전 정보를 조회</li>
+            </ul>
           </section>
           <section id="storage">
             <h3>5. 데이터 보관, 보호 및 삭제(권한 철회)</h3>
             <ul>
-              <li>모든 데이터 통신은 HTTPS(TLS) 암호화 연결을 통해 사용자 기기와 Google 서버 간에 직접 이루어집니다.</li>
-              <li>로그인 토큰 및 오프라인 캐시는 사용자 기기 내부(로컬)에만 저장됩니다.</li>
-              <li>
-                사용자는 앱 내에서 로그아웃하거나 앱을 삭제하여 기기에 저장된 모든 로컬 데이터를 즉시 삭제할 수 있으며,
-                언제든지 Google 계정 권한 관리 페이지(<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>)에서
-                본 앱의 액세스 권한을 철회할 수 있습니다.
-              </li>
+              <li>Google 사용자 데이터는 HTTPS(TLS)로 암호화되어 사용자 기기와 Google 서버 사이에서 직접 오갑니다.</li>
+              <li>로그인 정보와 오프라인 캐시는 사용자 기기에 저장됩니다. Android의 백업 기능이 켜져 있으면 앱 데이터가 사용자 본인 Google 계정의 백업에 포함될 수 있습니다.</li>
+              <li>Windows PC: 프로그램을 제거해도 로그인 정보와 캐시는 남습니다. 모두 지우려면 프로그램을 종료한 뒤 <code>%APPDATA%\바탕화면 달력</code> 폴더를 삭제해 주세요.</li>
+              <li>Android: 앱을 삭제하면 기기에 저장된 앱 데이터가 함께 삭제됩니다. 로그아웃은 Google 연결만 해제하며, 기기에 저장된 일정은 남습니다.</li>
+              <li>앱의 접근 권한은 언제든지 Google 계정 권한 관리 페이지(<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>)에서 철회할 수 있습니다. Google 캘린더, 할 일, 드라이브에 저장된 데이터는 사용자의 Google 계정에 그대로 남습니다.</li>
             </ul>
           </section>
           <section id="limited-use">
@@ -143,7 +147,7 @@
       <div class="wrap policy">
         <div class="side">
           <h2>Privacy Policy — Desktop Calendar ("바탕화면 달력")</h2>
-          <p class="note"><strong>Last Updated:</strong> December 21, 2026</p>
+          <p class="note"><strong>Last Updated:</strong> December 27, 2026</p>
           <ol class="toc">
             <li><a href="#en-service">1. Overview</a></li>
             <li><a href="#en-data">2. Google User Data Accessed</a></li>
@@ -196,20 +200,24 @@
               or share Google user data with the developer or any third parties.
             </p>
             <p>
-              (Optional weather and Korean school meal features send only the user-selected location coordinates or school
-              name—never personal or Google account information—to Open-Meteo and NEIS public APIs.)
+              Optional features such as weather, school meals and public holidays send only the information below to external services. It never includes Google account information, events, tasks or attachments. As with any internet connection, each service receives the device's IP address.
             </p>
+            <ul>
+              <li>Weather and air quality: coordinates of the selected location → Open-Meteo</li>
+              <li>Location search: the search text entered → OpenStreetMap (Nominatim), Open-Meteo</li>
+              <li>School search and meals: school name or school code → NEIS</li>
+              <li>Public holidays: the year and month requested → Korea Public Data Portal (data.go.kr)</li>
+              <li>Update check: version information is read from mydeskcal.xyz, GitHub or Google Drive, without sending personal information</li>
+            </ul>
           </section>
           <section id="en-storage">
             <h3>5. Data Storage, Security, Retention &amp; Deletion</h3>
             <ul>
-              <li>All data is transmitted directly between the user's device and Google servers over encrypted HTTPS (TLS) connections.</li>
-              <li>Authentication tokens and offline cache are stored strictly locally on the user's device.</li>
-              <li>
-                Users can delete all locally stored data at any time by signing out or uninstalling the app, and can revoke
-                Google account access anytime at
-                <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>.
-              </li>
+              <li>Google user data is transmitted directly between the user's device and Google servers over encrypted HTTPS (TLS) connections.</li>
+              <li>Sign-in credentials and the offline cache are stored on the user's device. If Android backup is turned on, app data may be included in the backup of the user's own Google account.</li>
+              <li>Windows PC: sign-in credentials and the cache remain after the program is uninstalled. To delete them all, close the program and delete the <code>%APPDATA%\바탕화면 달력</code> folder.</li>
+              <li>Android: uninstalling the app deletes the app data stored on the device. Signing out only disconnects the Google account; events stored on the device remain.</li>
+              <li>Users can revoke the app's access at any time at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>. Data stored in Google Calendar, Tasks and Drive remains in the user's Google account.</li>
             </ul>
           </section>
           <section id="en-limited-use">
