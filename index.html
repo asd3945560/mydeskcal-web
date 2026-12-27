@@ -4,28 +4,30 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>바탕화면 달력 (Desktop Calendar) — 공식 홈페이지</title>
-  <meta name="description" content="Windows PC 바탕화면과 Android 모바일 홈 화면 위젯에서 Google 캘린더와 Google 할 일을 실시간으로 동기화하고 관리하는 무료 일정 관리 앱, 바탕화면 달력(Desktop Calendar).">
+  <meta name="description" content="PC 바탕화면에 떠 있는 무료 Google 캘린더. 회의 자료를 날짜에 끌어다 놓으면 내 구글 드라이브에 저장되고, 고친 내용도 자동으로 반영됩니다. Android 위젯, 학교 급식, 날씨·미세먼지까지.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mydeskcal.xyz/">
   <meta property="og:title" content="바탕화면 달력 (Desktop Calendar)">
-  <meta property="og:description" content="Google 캘린더·할 일 실시간 동기화, 홈 화면 위젯, 정각 알람, 날씨·급식 조회를 지원하는 Windows PC 및 Android 일정 관리 앱">
-  <meta property="og:image" content="https://mydeskcal.xyz/feature.png">
+  <meta property="og:description" content="일정에 파일까지 담는 무료 바탕화면 달력. 끌어다 놓으면 내 구글 드라이브에 저장되고 폰에서도 열립니다.">
+  <meta property="og:image" content="https://mydeskcal.xyz/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#a9dcee">
+  <link rel="canonical" href="https://mydeskcal.xyz/">
   <link rel="icon" type="image/png" href="/icon.png">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="/home.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="/">
-        <img src="/icon.png" alt="바탕화면 달력 아이콘" width="34" height="34">
-        <span>바탕화면 달력 (Desktop Calendar)</span>
-      </a>
-      <nav class="nav" aria-label="주요 메뉴">
-        <a href="/" aria-current="page">홈</a>
-        <a href="#mobile-install">모바일 설치</a>
-        <a href="#screenshots">미리보기</a>
-        <a href="#features">주요 기능</a>
-        <a href="#google-api">권한·저장 안내</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/icon.png" alt="" width="34" height="34">바탕화면 달력</a>
+      <nav aria-label="주요 메뉴">
+        <a href="#drive">드라이브 연동</a>
+        <a href="#daily">급식·날씨</a>
+        <a href="#mobile">휴대폰</a>
+        <a class="keep" href="#install">설치</a>
         <a href="/privacy">개인정보처리방침</a>
       </nav>
     </div>
@@ -33,293 +35,196 @@
 
   <main>
     <section class="hero">
-      <div class="container">
-        <span class="hero-badge">Windows PC · Android Mobile · 무료 Google 캘린더 연동</span>
-        <h1>바탕화면 달력 (Desktop Calendar)</h1>
-        <p class="hero-sub">
-          웹 브라우저를 켤 필요 없이 Windows PC 바탕화면과 Android 홈 화면 위젯에서
-          내 Google 캘린더 일정과 할 일(Tasks)을 즉시 확인하고 실시간으로 관리하세요.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="https://github.com/asd3945560/mydeskcal-web/releases/latest/download/DesktopCalendarSetup.exe">
-            Windows PC 설치 파일 다운로드 (v3.3.8)
-          </a>
-          <a class="btn btn-android" href="#mobile-install">
-            Android 모바일 앱 설치 (베타 테스트)
-          </a>
-          <a class="btn btn-secondary" href="/privacy">
-            개인정보처리방침 (Privacy Policy)
-          </a>
+      <div class="wrap">
+        <p class="appname">바탕화면 달력 (Desktop Calendar)<span> · Windows와 Android · 무료</span></p>
+        <h1>일정에 파일까지 담는 바탕화면 달력</h1>
+        <p class="lead">컴퓨터를 켜면 내 Google 캘린더와 할 일이 바탕화면에 떠 있습니다. 회의 자료를 날짜에 끌어다 놓으면 내 구글 드라이브에 저장되고, 폰에서도 같은 일정에서 바로 열립니다.</p>
+        <div class="acts">
+          <a class="btn main" href="https://github.com/asd3945560/mydeskcal-web/releases/latest/download/DesktopCalendarSetup.exe">Windows PC 설치 파일 다운로드 (v3.3.8)</a>
+          <a class="btn sub" href="#install">Android 앱 설치 방법</a>
         </div>
-        <div class="hero-visual">
-          <img src="/feature.png" alt="바탕화면 달력 — 구글 캘린더·할일·드라이브 실시간 동기화, 월간 홈 위젯, 시간별 날씨·미세먼지, NEIS 학교 급식, 한국 음력" width="1024" height="500" fetchpriority="high">
+        <div class="desk">
+          <div class="glass" id="glass">
+            <button type="button" class="zoom" data-src="/shot_calendar.webp"><img src="/shot_calendar.webp" width="2200" height="1288" fetchpriority="high" alt="바탕화면 풍경 위에 반투명하게 떠 있는 2027년 3월 달력. 일정, 날씨, 급식, 파일이 붙은 일정이 함께 보인다"></button>
+          </div>
+          <div class="phone"><img src="/shot_phone_month.webp" width="720" height="1600" alt="같은 일정이 보이는 Android 앱의 월간 달력"></div>
+          <label class="dial" for="alpha">배경 비침 조절해 보기 <input type="range" id="alpha" min="12" max="92" value="26"></label>
         </div>
       </div>
     </section>
 
-    <section id="mobile-install" class="section">
-      <div class="container">
-        <article class="card mobile-install-card">
-          <div class="mobile-install-head">
-            <span class="hero-badge">Android 모바일 앱 · Google Play 비공개 테스트 참여 안내</span>
-            <h2 class="section-title">Android 모바일 앱 설치 방법 (2단계)</h2>
-            <p class="mobile-install-desc">
-              현재 Google Play 정식 출시 심사를 위한 비공개 테스트를 진행 중입니다.
-              아래 <strong>1단계 → 2단계</strong> 순서대로 진행하시면 Play 스토어에서 바로 설치하실 수 있으며,
-              정식 출시 이후에는 Play 스토어에서 바로 설치할 수 있도록 1단계 링크로 전환될 예정입니다.
-            </p>
-          </div>
-          <div class="install-steps-grid">
-            <div class="step-card">
-              <span class="step-num">STEP 1</span>
-              <h3>테스터 그룹 가입</h3>
-              <p>
-                스마트폰 Google Play 스토어에 로그인된 <strong>구글 계정</strong>으로 테스터 그룹에 가입합니다.
-                별도 승인 대기 없이 즉시 가입됩니다.
-              </p>
-              <a class="btn btn-secondary step-btn" href="https://groups.google.com/g/mydeskcal-testers" target="_blank" rel="noopener noreferrer">
-                1단계: 테스터 그룹 가입하기 →
-              </a>
+    <section class="band drive" id="drive">
+      <div class="wrap">
+        <h2>USB도, <span class="nb">‘나에게 보내기’도</span> 이제 필요 없습니다</h2>
+        <p class="lead">자료는 일정을 따라다녀야 찾기 쉽습니다. 파일을 일정에 붙여 두면 보관은 내 구글 드라이브가 맡고, 달력에서는 그날을 눌러 바로 꺼내 씁니다.</p>
+        <ol class="flow">
+          <li class="s1">
+            <div class="stage">
+              <div class="file"><svg viewBox="0 0 26 32" aria-hidden="true"><path d="M3 0h14l9 9v20a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3Z" fill="#cf3349"/><path d="M17 0l9 9h-9Z" fill="#f7a6ae"/><path d="M6 16h14M6 21h14M6 26h9" stroke="#fff" stroke-width="2"/></svg>체험학습 안내.pdf</div>
+              <img class="win" src="/shot_drop.webp" width="1300" height="1471" loading="lazy" alt="일정 창 위로 파일을 끌어오자 ‘여기에 파일을 놓으면 바로 첨부됩니다’라고 안내하는 화면">
             </div>
-            <div class="step-card">
-              <span class="step-num">STEP 2</span>
-              <h3>Google Play에서 테스트 참여 &amp; 설치</h3>
-              <p>
-                그룹 가입 후 아래 링크에서 <strong>[테스터가 되기]</strong>를 누르고
-                Google Play 스토어에서 <strong>바탕화면 달력</strong> 앱을 설치합니다.
-              </p>
-              <a class="btn btn-android step-btn" href="https://play.google.com/apps/testing/com.desktopcalendar.desktop_calendar_mobile" target="_blank" rel="noopener noreferrer">
-                2단계: Google Play에서 앱 설치하기 →
-              </a>
+            <div><h3>끌어다 놓으면 끝</h3><p>빈 날짜에 놓으면 파일 이름으로 일정이 생깁니다. 이미 있는 일정에 놓으면 그 일정에 붙습니다. 여러 파일도, 폴더째로도 됩니다.</p></div>
+          </li>
+          <li class="s2">
+            <div class="stage">
+              <img class="win" src="/shot_att.webp" width="1000" height="809" loading="lazy" alt="일정에 붙은 한글 파일과 엑셀 파일을 바로 열거나 저장하는 첨부파일 관리 창">
+              <img class="toast" src="/shot_toast.webp" width="988" height="100" loading="lazy" alt="‘학년 협의록.hwpx’ 구글 드라이브 자동 저장 완료 알림">
             </div>
-          </div>
-          <div class="callout install-tips">
-            <strong>설치 안내 팁:</strong>
-            그룹 가입 직후 Google Play 권한 반영에 <strong>2~10분 정도</strong> 걸릴 수 있습니다.
-            설치 화면이 바로 열리지 않을 때는 3~5분 뒤 <strong>Play 스토어 앱을 완전히 닫았다가 다시 연 뒤</strong> 2단계 버튼을 눌러 주세요.
-            (Play 스토어 우측 상단 계정이 1단계에서 가입한 구글 계정과 동일한지 꼭 확인해 주세요.)
-          </div>
-        </article>
+            <div><h3>고치고 저장하면 드라이브도 바뀝니다</h3><p>달력에서 한글·엑셀 파일을 열어 고치고 저장하세요. 드라이브에 있는 원본이 자동으로 새 내용이 됩니다. 다시 올릴 일이 없습니다.</p></div>
+          </li>
+          <li class="s3">
+            <div class="stage"><div class="phone"><img src="/shot_phone_files.webp" width="720" height="1600" loading="lazy" alt="Android 앱의 같은 일정에 첨부된 파일 두 개가 보이는 화면"></div></div>
+            <div><h3>폰에서도 그 일정에 그대로</h3><p>회의실에 들어가며 일정을 누르면 자료가 있습니다. 파일을 누르면 구글 드라이브로 열리고, 폰에 있는 파일도 붙일 수 있습니다.</p></div>
+          </li>
+        </ol>
+        <ul class="facts">
+          <li><strong>내 드라이브에만 저장</strong>‘바탕화면 달력 첨부파일’ 폴더에 모입니다. 개발자 서버를 거치지 않습니다.</li>
+          <li><strong>파일 이름으로도 검색</strong>날짜가 기억나지 않아도 됩니다. 첨부가 있는 일정만 골라 볼 수도 있습니다.</li>
+          <li><strong>실수로 지워도 복원</strong>PC에서 지운 일정은 Ctrl+Z로 되돌립니다. 붙어 있던 파일도 함께 돌아옵니다.</li>
+        </ul>
       </div>
     </section>
 
-    <section id="screenshots" class="section">
-      <div class="container">
-        <h2 class="section-title">앱 화면 미리보기 (App Screenshots)</h2>
-
-        <h3 class="screenshots-subhead">Windows PC 바탕화면 달력</h3>
-        <figure class="shot-card pc-featured-shot">
-          <button type="button" class="shot-trigger" data-wide="1" data-src="/pc_main.jpg" data-caption="Windows PC — 투명 다크 글래스 바탕화면 달력 전체 화면 (투명도 조절 · 바탕화면 고정 · 음력/공휴일 · 날씨 · 급식)">
-            <img src="/pc_main.jpg" alt="Windows PC 바탕화면 위에 반투명 다크 글래스 스타일로 고정된 바탕화면 달력 메인 실행 화면" width="1024" height="668" loading="lazy">
-          </button>
-          <figcaption>
-            바탕화면 고정 · 투명도 조절 · 실시간 날씨·급식·음력·공휴일 한눈에 보기
-            <span>Translucent Dark Glass Desktop Calendar (Windows PC)</span>
-          </figcaption>
-        </figure>
-        <div class="pc-shots-grid">
-          <figure class="shot-card pc-shot-card">
-            <button type="button" class="shot-trigger" data-wide="1" data-src="/pc_editor.jpg" data-caption="Windows PC — 일정·할일 빠른 입력 및 알람 설정">
-              <img src="/pc_editor.jpg" alt="Windows PC 바탕화면 달력 일정 및 할일 입력, 시간·알람·반복·색상 설정 화면" width="1024" height="706" loading="lazy">
-            </button>
-            <figcaption>
-              일정 · 할일 통합 입력창
-              <span>Events, Tasks &amp; Alarms</span>
-            </figcaption>
-          </figure>
-
-          <figure class="shot-card pc-shot-card">
-            <button type="button" class="shot-trigger" data-wide="1" data-src="/pc_drive.jpg" data-caption="Windows PC — Google Drive 일정 파일 첨부 및 관리">
-              <img src="/pc_drive.jpg" alt="Windows PC 바탕화면 달력 Google Drive 파일 첨부 및 열기·저장 관리 화면" width="1024" height="754" loading="lazy">
-            </button>
-            <figcaption>
-              Google Drive 파일 첨부
-              <span>Direct Drive Attachment Sync</span>
-            </figcaption>
-          </figure>
-
-          <figure class="shot-card pc-shot-card">
-            <button type="button" class="shot-trigger" data-wide="0" data-src="/pc_meal.png" data-caption="Windows PC — 오늘의 학교 급식 식단표 팝업 (NEIS 연동)">
-              <img src="/pc_meal.png" alt="Windows PC 바탕화면 달력 오늘의 학교 급식 식단표 팝업 화면" width="510" height="570" loading="lazy">
-            </button>
-            <figcaption>
-              학교 급식 식단표 팝업
-              <span>NEIS School Meal Viewer</span>
-            </figcaption>
-          </figure>
-        </div>
-
-        <h3 class="screenshots-subhead">Android 모바일 앱 &amp; 홈 화면 위젯</h3>
-        <div class="screenshots-grid">
-          <figure class="shot-card">
-            <button type="button" class="shot-trigger" data-src="/screen1.png" data-caption="고대비 월간 달력 &amp; 빠른 일정 입력">
-              <img src="/screen1.png" alt="바탕화면 달력 월간 달력 및 빠른 일정 화면" width="1080" height="1920" loading="lazy">
-            </button>
-            <figcaption>
-              월간 달력 &amp; 빠른 일정
-              <span>High-Contrast Monthly View</span>
-            </figcaption>
-          </figure>
-
-          <figure class="shot-card">
-            <button type="button" class="shot-trigger" data-src="/screen2.png" data-caption="4×4 월간 · 4×2 오늘 홈 화면 위젯">
-              <img src="/screen2.png" alt="안드로이드 4x4 월간 위젯 및 4x2 오늘 위젯 화면" width="1080" height="1920" loading="lazy">
-            </button>
-            <figcaption>
-              월간 · 오늘 홈 위젯
-              <span>Interactive Home Widgets</span>
-            </figcaption>
-          </figure>
-
-          <figure class="shot-card">
-            <button type="button" class="shot-trigger" data-src="/screen3.png" data-caption="잠금화면 정각 알람 &amp; 휠 시간 피커">
-              <img src="/screen3.png" alt="잠금화면 지원 정각 알람 및 휠 시간 선택 화면" width="1080" height="1920" loading="lazy">
-            </button>
-            <figcaption>
-              잠금화면 정각 알람
-              <span>Exact Alarms &amp; Time Picker</span>
-            </figcaption>
-          </figure>
-
-          <figure class="shot-card">
-            <button type="button" class="shot-trigger" data-src="/screen4.png" data-caption="날씨·미세먼지·학교 급식 &amp; PC 실시간 연동">
-              <img src="/screen4.png" alt="실시간 날씨, 미세먼지, NEIS 학교 급식 및 PC 실시간 연동 화면" width="1080" height="1920" loading="lazy">
-            </button>
-            <figcaption>
-              날씨 · 급식 · PC 연동
-              <span>Weather, Meals &amp; PC Sync</span>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="features" class="section">
-      <div class="container">
-        <h2 class="section-title">주요 기능 (Key Features)</h2>
-        <div class="grid-3">
-          <article class="card">
-            <h3>빠르고 직관적인 위젯</h3>
-            <p>
-              웹 브라우저를 열지 않아도 PC 바탕화면과 스마트폰 홈 화면에서
-              즉시 일정을 확인하고 새 일정을 추가할 수 있습니다.
-            </p>
-          </article>
-          <article class="card">
-            <h3>드래그 앤 드롭 일정 이동</h3>
-            <p>
-              일정이 변경되었나요? 복잡한 수정 화면 없이 마우스로 일정을 클릭하고
-              원하는 날짜로 끌어다 놓기만 하면 즉시 변경됩니다.
-            </p>
-          </article>
-          <article class="card">
-            <h3>모든 기기 실시간 동기화</h3>
-            <p>
-              Google 캘린더와 Google Tasks를 기반으로 작동하여,
-              PC에서 작성한 일정이 스마트폰과 스마트워치에 실시간으로 동기화됩니다.
-            </p>
-          </article>
-          <article class="card">
-            <h3>사용자 맞춤 다크 글래스 UI</h3>
-            <p>
-              iOS 스타일 다크 글래스 UI, 바탕화면 고정, 투명도 조절, 글씨 크기 조절,
-              음력 및 공휴일 표시를 지원합니다.
-            </p>
-          </article>
-          <article class="card">
-            <h3>생활 정보 &amp; 정각 알람</h3>
-            <p>
-              실시간 날씨·미세먼지, 학교 급식 조회, Android 잠금화면 정각 알람 및
-              인터랙티브 월간/오늘 위젯을 제공합니다.
-            </p>
-          </article>
-          <article class="card">
-            <h3>구글 드라이브 첨부파일 연동</h3>
-            <p>
-              일정에 파일이나 폴더를 첨부하면 별도 외부 서버가 아닌 사용자 본인의 Google Drive
-              <strong>내 드라이브 &gt; 바탕화면 달력 첨부파일</strong> 폴더에 안전하게 저장·동기화됩니다.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container card-stack">
-        <article class="card">
-          <h2 class="section-title">앱의 목적 (App Purpose)</h2>
-          <p>
-            <strong>바탕화면 달력(Desktop Calendar)</strong>은 Windows PC 바탕화면 및 Android 모바일 위젯에서
-            사용자의 Google 캘린더 일정과 Google 할 일(Tasks)을 한눈에 확인하고,
-            쉽고 빠르게 추가·수정·삭제할 수 있도록 돕는 무료 일정 관리 애플리케이션입니다.
-          </p>
-          <hr class="lang-divider">
-          <p lang="en">
-            <strong>Desktop Calendar ("바탕화면 달력")</strong> is a free Windows desktop and Android mobile
-            calendar application that displays users' Google Calendar events and Google Tasks directly on their
-            desktop or home screen widget, enabling fast and convenient creation, editing, and management of schedules.
-          </p>
-        </article>
-
-        <article id="google-api" class="card">
-          <h2 class="section-title">Google API 권한 요청 사유 및 데이터 보호 (Scopes &amp; Data Policy)</h2>
-          <p>
-            바탕화면 달력은 사용자의 일정과 할 일을 표시·관리하기 위해 사용자가 명시적으로 동의한 경우에만 아래의 Google API 권한을 요청합니다.
-          </p>
-          <ul class="scope-list">
-            <li>
-              <code>https://www.googleapis.com/auth/calendar</code> :
-              Google 캘린더의 일정을 불러오고, 앱 내에서 직접 추가·수정·드래그 이동·삭제하여 실시간 동기화하기 위해 사용됩니다.
-            </li>
-            <li>
-              <code>https://www.googleapis.com/auth/tasks</code> :
-              Google Tasks(할 일) 목록을 달력과 함께 표시하고 생성·수정·완료 처리·삭제하기 위해 사용됩니다.
-            </li>
-            <li>
-              <code>https://www.googleapis.com/auth/drive.file</code> <em>(선택 기능)</em> :
-              사용자가 일정에 직접 선택한 첨부파일을 본인의 Google Drive(<strong>내 드라이브 &gt; 바탕화면 달력 첨부파일</strong> 폴더)에 업로드하고 연결할 때만 사용됩니다.
-            </li>
+    <section class="band">
+      <div class="wrap duo">
+        <div>
+          <h2>말하듯 적으면 날짜와 시간이 채워집니다</h2>
+          <p class="lead">시간 칸을 하나씩 고를 필요가 없습니다. 제목만 적으면 날짜와 시각을 알아서 넣습니다. PC와 폰 모두 됩니다.</p>
+          <ul class="says">
+            <li><q>다음 주 화요일 3시 회의</q><span>3월 16일 오후 3:00</span></li>
+            <li><q>내일 저녁 7시 동아리</q><span>3월 11일 오후 7:00</span></li>
           </ul>
-          <div class="callout">
-            <strong>📁 첨부파일 저장 위치 안내:</strong>
-            PC 및 모바일 앱에서 일정에 첨부한 모든 파일은 개발자 서버가 아닌
-            사용자 본인 Google 계정의 <strong>내 드라이브 &gt; 바탕화면 달력 첨부파일</strong> 폴더에 저장됩니다.
-            Google 드라이브에서 언제든 직접 확인·관리·삭제하실 수 있습니다.
+          <p class="note" style="margin-top:14px">3월 10일 수요일에 적은 경우입니다. 다르게 알아들었다면 한 번 눌러 오전과 오후를 바꿉니다.</p>
+        </div>
+        <button type="button" class="zoom" data-src="/shot_new.webp"><img class="shot" src="/shot_new.webp" width="1300" height="1097" loading="lazy" alt="‘다음 주 화요일 3시 회의’라고 적자 3월 16일, 오후 3시로 자동 지정된 일정 입력 창"></button>
+      </div>
+    </section>
+
+    <section class="band daily" id="daily">
+      <div class="wrap duo">
+        <div class="pair">
+          <button type="button" class="zoom" data-src="/shot_hourly.webp"><img class="shot" src="/shot_hourly.webp" width="1100" height="1139" loading="lazy" alt="시간별 기온, 강수 확률, 미세먼지와 초등학교 실외수업 기준을 보여 주는 창"></button>
+          <button type="button" class="zoom" data-src="/shot_meal.webp"><img class="shot" src="/shot_meal.webp" width="760" height="1098" loading="lazy" alt="오늘의 학교 중식 식단표 창"></button>
+        </div>
+        <div>
+          <h2>아침마다 찾아보던 것이 달력에 있습니다</h2>
+          <ul class="plain">
+            <li><strong>오늘 급식</strong>학교를 한 번 정해 두면 나이스 식단이 날짜마다 표시됩니다. 누르면 전체 메뉴와 열량이 보입니다.</li>
+            <li><strong>시간별 날씨와 미세먼지</strong>체육 시간에 나가도 되는지 초등학교 실외수업 기준으로 알려 줍니다.</li>
+            <li><strong>공휴일, 음력, D-Day</strong>음력 생신은 해마다 바뀌는 날짜에 맞춰 반복됩니다. 중요한 마감은 며칠 남았는지 위쪽에 떠 있습니다.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band mobile" id="mobile">
+      <div class="wrap">
+        <div class="panel">
+          <h2>폰 홈 화면에도 같은 달력</h2>
+          <p class="lead">PC에서 적은 일정이 폰에, 폰에서 적은 일정이 PC에 나타납니다. 앱을 열지 않아도 위젯에서 이번 달을 넘겨 보고 바로 일정을 더합니다.</p>
+          <ul class="plain">
+            <li><strong>월간 위젯과 오늘 위젯</strong>4×4 크기에는 한 달, 4×2 크기에는 오늘 일정·날씨·급식이 담깁니다. 글씨 크기와 투명도도 바꿀 수 있습니다.</li>
+            <li><strong>잠금화면에서도 울리는 알람</strong>일정 시각에 맞춰 울립니다.</li>
+            <li><strong>아침 날씨 알림</strong>정해 둔 시각에 오늘 날씨와 옷차림을 알려 줍니다.</li>
+          </ul>
+        </div>
+        <div class="phone home">
+          <div class="bar" aria-hidden="true"><span>9:30</span><span>100%</span></div>
+          <img src="/shot_widget_month.webp" width="944" height="1216" loading="lazy" alt="Android 홈 화면의 월간 달력 위젯">
+          <img src="/shot_widget_today.webp" width="944" height="586" loading="lazy" alt="오늘 일정과 날씨, 급식이 보이는 오늘 위젯">
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="features">
+      <div class="wrap">
+        <h2>매일 쓰면 고마운 기능들</h2>
+        <ul class="small">
+          <li><strong>끌어서 날짜 옮기기</strong>일정을 잡아 다른 날짜에 놓습니다. <kbd>Ctrl</kbd>을 누르고 놓으면 복사됩니다.</li>
+          <li><strong>할 일도 한 화면에</strong>Google 할 일(Tasks)이 일정과 함께 보이고, 달력에서 바로 완료 표시를 합니다.</li>
+          <li><strong>공유 캘린더 함께 보기</strong>가족이나 부서가 함께 쓰는 Google 캘린더도 같이 표시합니다.</li>
+          <li><strong>바탕화면에 고정</strong>움직이지 않게 배경처럼 붙여 두고, 그 위에서 평소처럼 일합니다.</li>
+          <li><strong>내 배경에 맞춘 색</strong>투명도, 배경색, 글씨 크기, 일정 색을 고릅니다.</li>
+          <li><strong>평일만 보기</strong>주말을 숨기고 월요일부터 금요일까지 넓게 봅니다.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band install" id="install">
+      <div class="wrap">
+        <h2>설치하기</h2>
+        <div class="cols">
+          <div class="col">
+            <h3>Windows PC</h3>
+            <ol>
+              <li>설치 파일을 내려받아 실행합니다. 관리자 권한은 필요하지 않습니다.</li>
+              <li>‘Windows의 PC 보호’ 창이 뜨면 <strong>추가 정보</strong>를 누르고 <strong>실행</strong>을 누릅니다. 개인이 만든 프로그램에 나오는 안내입니다.</li>
+              <li>Google 계정으로 로그인하고 권한을 모두 선택하면 내 일정이 나타납니다.</li>
+            </ol>
+            <div class="tail"><a class="btn main" href="https://github.com/asd3945560/mydeskcal-web/releases/latest/download/DesktopCalendarSetup.exe">Windows PC 설치 파일 다운로드 (v3.3.8)</a></div>
+            <p class="note">새 버전이 나오면 프로그램이 알려 주고 업데이트합니다.</p>
           </div>
-          <p>
-            사용자의 데이터는 오직 사용자 본인의 기기(PC/모바일)와 Google 서버 간에만 직접 통신하며,
-            개발자의 외부 서버나 제3자에게 절대 전송·저장·공유되지 않습니다.
-          </p>
+          <div class="col" id="mobile-install">
+            <h3>Android 휴대폰 (비공개 테스트 중)</h3>
+            <ol>
+              <li>Play 스토어에서 쓰는 Google 계정으로 <strong>테스터 그룹</strong>에 가입합니다. 승인을 기다리지 않습니다.</li>
+              <li>테스트 참여 페이지에서 <strong>테스터가 되기</strong>를 누르고 Play 스토어에서 앱을 설치합니다.</li>
+            </ol>
+            <div class="tail">
+              <a class="btn dark" href="https://groups.google.com/g/mydeskcal-testers" target="_blank" rel="noopener noreferrer">1단계: 테스터 그룹 가입하기</a>
+              <a class="btn line" href="https://play.google.com/apps/testing/com.desktopcalendar.desktop_calendar_mobile" target="_blank" rel="noopener noreferrer">2단계: Google Play에서 앱 설치하기</a>
+            </div>
+            <p class="note">가입이 반영되기까지 2~10분쯤 걸릴 수 있습니다. 2단계 화면이 열리지 않으면 Play 스토어를 완전히 닫았다가 다시 열고, 두 단계의 계정이 같은지 확인해 주세요.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-          <hr class="lang-divider">
+    <section class="band">
+      <div class="wrap faq">
+        <h2>자주 묻는 것</h2>
+        <div>
+          <details open><summary>정말 무료인가요?</summary><p>네. PC 프로그램과 Android 앱 모두 무료입니다. 첨부파일은 내 구글 드라이브의 저장 공간을 씁니다.</p></details>
+          <details><summary>개발자가 내 일정이나 파일을 볼 수 있나요?</summary><p>볼 수 없습니다. 일정과 파일은 내 기기와 Google 서버 사이에서만 오가고, 개발자 서버로 보내지 않습니다.</p></details>
+          <details><summary>원래 쓰던 Google 캘린더 일정이 그대로 나오나요?</summary><p>네. 로그인하면 기존 일정과 할 일이 그대로 표시됩니다. 여기서 추가한 일정도 Google 캘린더에 저장됩니다.</p></details>
+          <details><summary>Google 계정 없이도 쓸 수 있나요?</summary><p>Android 앱은 로그인하지 않고도 일정을 폰에 저장해 쓸 수 있습니다. PC 프로그램과 파일 첨부 기능은 Google 로그인이 필요합니다.</p></details>
+          <details><summary>아이폰에서도 되나요?</summary><p>아이폰용 앱은 없습니다. 다만 PC에서 적은 일정은 Google 캘린더에 저장되므로, 아이폰의 Google 캘린더 앱에서 볼 수 있습니다.</p></details>
+          <p class="note" style="padding:20px 2px 0">이 페이지의 화면은 실제 프로그램을 찍은 것이고, 화면 속 일정·학교·급식·날씨는 예시입니다.</p>
+        </div>
+      </div>
+    </section>
 
-          <div lang="en">
-            <p>Desktop Calendar requests the following Google API scopes only with explicit user consent:</p>
-            <ul class="scope-list">
-              <li>
-                <code>https://www.googleapis.com/auth/calendar</code> — to display, create, edit, reschedule,
-                and delete your Google Calendar events directly from the app.
-              </li>
-              <li>
-                <code>https://www.googleapis.com/auth/tasks</code> — to view, create, edit, complete,
-                and delete your Google Tasks alongside your calendar schedule.
-              </li>
-              <li>
-                <code>https://www.googleapis.com/auth/drive.file</code> <em>(optional)</em> — solely to upload
-                and link files explicitly selected by the user as event attachments into their own Google Drive folder
-                (<strong>My Drive &gt; 바탕화면 달력 첨부파일</strong>).
-              </li>
-            </ul>
-            <p>
-              All user data communicates directly between the user's device and Google servers and is NEVER
-              transmitted to, stored on, or shared with the developer's servers or any third parties.
-            </p>
-            <div class="callout">
-              Desktop Calendar's use and transfer of information received from Google APIs to any other app will adhere
-              to the
-              <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">
-                Google API Services User Data Policy
-              </a>, including the Limited Use requirements.
+    <section class="band legal" id="google-api">
+      <div class="wrap">
+        <article>
+          <h2>앱의 목적 (App Purpose)</h2>
+          <div class="two">
+            <p><strong>바탕화면 달력(Desktop Calendar)</strong>은 Windows PC 바탕화면 및 Android 모바일 위젯에서 사용자의 Google 캘린더 일정과 Google 할 일(Tasks)을 한눈에 확인하고, 쉽고 빠르게 추가·수정·삭제할 수 있도록 돕는 무료 일정 관리 애플리케이션입니다.</p>
+            <p lang="en"><strong>Desktop Calendar ("바탕화면 달력")</strong> is a free Windows desktop and Android mobile calendar application that displays users' Google Calendar events and Google Tasks directly on their desktop or home screen widget, enabling fast and convenient creation, editing, and management of schedules.</p>
+          </div>
+        </article>
+        <article>
+          <h2>Google API 권한 요청 사유 및 데이터 보호 (Scopes &amp; Data Policy)</h2>
+          <div class="two">
+            <div>
+              <p>바탕화면 달력은 사용자의 일정과 할 일을 표시·관리하기 위해 사용자가 명시적으로 동의한 경우에만 아래의 Google API 권한을 요청합니다.</p>
+              <ul class="scopes">
+                <li><code>https://www.googleapis.com/auth/calendar</code><br>Google 캘린더의 일정을 불러오고, 앱 내에서 직접 추가·수정·드래그 이동·삭제하여 실시간 동기화하기 위해 사용됩니다.</li>
+                <li><code>https://www.googleapis.com/auth/tasks</code><br>Google Tasks(할 일) 목록을 달력과 함께 표시하고 생성·수정·완료 처리·삭제하기 위해 사용됩니다.</li>
+                <li><code>https://www.googleapis.com/auth/drive.file</code> (선택 기능)<br>사용자가 일정에 직접 선택한 첨부파일을 본인의 Google Drive(<strong>내 드라이브 &gt; 바탕화면 달력 첨부파일</strong> 폴더)에 업로드하고 연결할 때만 사용됩니다.</li>
+              </ul>
+              <p>첨부한 모든 파일은 개발자 서버가 아닌 사용자 본인 Google 계정의 <strong>내 드라이브 &gt; 바탕화면 달력 첨부파일</strong> 폴더에 저장되며, Google 드라이브에서 언제든 직접 확인·관리·삭제할 수 있습니다.</p>
+              <p>사용자의 데이터는 오직 사용자 본인의 기기(PC/모바일)와 Google 서버 간에만 직접 통신하며, 개발자의 외부 서버나 제3자에게 절대 전송·저장·공유되지 않습니다.</p>
+            </div>
+            <div lang="en">
+              <p>Desktop Calendar requests the following Google API scopes only with explicit user consent:</p>
+              <ul class="scopes">
+                <li><code>https://www.googleapis.com/auth/calendar</code><br>To display, create, edit, reschedule, and delete your Google Calendar events directly from the app.</li>
+                <li><code>https://www.googleapis.com/auth/tasks</code><br>To view, create, edit, complete, and delete your Google Tasks alongside your calendar schedule.</li>
+                <li><code>https://www.googleapis.com/auth/drive.file</code> (optional)<br>Solely to upload and link files explicitly selected by the user as event attachments into their own Google Drive folder (<strong>My Drive &gt; 바탕화면 달력 첨부파일</strong>).</li>
+              </ul>
+              <p>All user data communicates directly between the user's device and Google servers and is NEVER transmitted to, stored on, or shared with the developer's servers or any third parties.</p>
+              <p>Desktop Calendar's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
             </div>
           </div>
         </article>
@@ -327,50 +232,31 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>바탕화면 달력 (Desktop Calendar)</strong> · 제작: <strong>우진쌤</strong> · 문의:
-        <a href="mailto:asd3945560@gmail.com">asd3945560@gmail.com</a>
-      </div>
-      <div class="footer-links">
-        <a href="https://mydeskcal.xyz/">홈페이지</a>
-        <a href="https://mydeskcal.xyz/privacy">개인정보처리방침 (Privacy Policy)</a>
-      </div>
+  <footer class="foot">
+    <div class="wrap">
+      <div><strong>바탕화면 달력 (Desktop Calendar)</strong><span>제작 우진쌤</span><span>문의 <a href="mailto:asd3945560@gmail.com">asd3945560@gmail.com</a></span></div>
+      <div><a href="https://mydeskcal.xyz/">홈페이지</a><a href="https://mydeskcal.xyz/privacy">개인정보처리방침 (Privacy Policy)</a></div>
     </div>
   </footer>
 
-  <dialog id="shot-lightbox" class="lightbox" closedby="any" aria-label="스크린샷 확대 보기">
-    <div class="lightbox-bar">
-      <span id="lightbox-caption">미리보기</span>
-      <button type="button" class="lightbox-close" id="lightbox-close">닫기</button>
-    </div>
-    <img id="lightbox-img" src="" alt="">
-  </dialog>
+  <dialog id="big" aria-label="사진 크게 보기"><button type="button" id="shut">닫기</button><img id="bigimg" src="/icon.png" alt=""></dialog>
 
   <script>
-    (() => {
-      const dialog = document.getElementById('shot-lightbox');
-      const img = document.getElementById('lightbox-img');
-      const caption = document.getElementById('lightbox-caption');
-      const closeBtn = document.getElementById('lightbox-close');
-      if (!dialog || !img) return;
+  {
+    const big = document.getElementById('big'), pic = document.getElementById('bigimg');
+    document.querySelectorAll('.zoom').forEach((b) => b.addEventListener('click', () => {
+      pic.src = b.dataset.src;
+      pic.alt = b.querySelector('img').alt;
+      big.showModal();
+    }));
+    document.getElementById('shut').addEventListener('click', () => big.close());
+    big.addEventListener('click', (e) => { if (e.target === big) big.close(); });
 
-      document.querySelectorAll('.shot-trigger').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          img.src = btn.dataset.src || '';
-          img.alt = btn.dataset.caption || '';
-          caption.textContent = btn.dataset.caption || '미리보기';
-          dialog.classList.toggle('wide', btn.dataset.wide === '1');
-          dialog.showModal();
-        });
-      });
-
-      closeBtn.addEventListener('click', () => dialog.close());
-      dialog.addEventListener('click', (e) => {
-        if (e.target === dialog) dialog.close();
-      });
-    })();
+    const dial = document.getElementById('alpha'), glass = document.getElementById('glass');
+    const paint = () => glass.style.setProperty('--a', (104 - dial.value) / 100);
+    dial.addEventListener('input', paint);
+    paint();
+  }
   </script>
 </body>
 </html>
