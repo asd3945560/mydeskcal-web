@@ -1,4 +1,4 @@
-/* 첫 화면(index.html) 전용. 개인정보처리방침·schoolhub 페이지는 styles.css를 씀 */
+/* 첫 화면(index.html)과 개인정보처리방침(privacy.html)이 씀. schoolhub 페이지는 styles.css를 씀 */
 :root {
   color-scheme: light;
   --ink: #2a1228;
@@ -161,6 +161,33 @@ details p { padding: 0 2px 22px; color: var(--soft); max-width: 42em; }
 .scopes { display: grid; gap: 14px; }
 code { padding: 2px 6px; border-radius: 6px; background: #e8dbe5; font: .84em ui-monospace, Consolas, monospace; overflow-wrap: anywhere; word-break: break-all; }
 
+/* 개인정보처리방침 */
+.top nav a[aria-current] { background: rgba(255, 255, 255, .5); }
+.calm { padding-bottom: clamp(130px, 17vw, 250px); }
+.calm h1 { font-size: clamp(2rem, 4.8vw, 3.5rem); }
+.brief { padding-bottom: clamp(44px, 6vw, 76px); }
+.brief .facts { margin-top: 0; padding-top: 8px; border-top: 0; }
+.policy { display: grid; grid-template-columns: .62fr 1.38fr; gap: clamp(28px, 5vw, 80px); align-items: start; }
+.legal .policy { gap: clamp(28px, 5vw, 80px); }
+.side { position: sticky; top: 92px; }
+.side h2 { font-size: clamp(1.5rem, 2.6vw, 2rem); }
+.side .note { margin-top: 10px; }
+.toc { margin-top: 18px; border-top: 1px solid var(--line); }
+.toc a { display: block; padding: 11px 2px; border-bottom: 1px solid var(--line); color: var(--soft); font-size: .98rem; font-weight: 600; text-decoration: none; }
+.toc a:hover { color: var(--coral); }
+.legal .toc, .legal .toc a { border-color: #dccbd8; }
+.doc { display: grid; gap: clamp(36px, 4.4vw, 54px); max-width: 46em; }
+.doc h3, .legal .doc h3 { margin: 0 0 14px; font-size: clamp(1.25rem, 2vw, 1.5rem); font-weight: 800; }
+.doc p + p, .doc p + ul { margin-top: 14px; }
+.doc section > ul { display: grid; gap: 10px; }
+.doc section > ul:not(.scopes) > li { position: relative; padding-left: 20px; }
+.doc section > ul:not(.scopes) > li::before { content: ""; position: absolute; left: 2px; top: .68em; width: 7px; height: 7px; border-radius: 50%; background: var(--coral); }
+.doc .scopes > li { padding: 18px 20px; border-radius: 16px; background: var(--coral-pale); }
+.legal .doc .scopes > li { background: #fff; }
+.doc .scopes code { background: #fff; }
+.legal .doc .scopes code { background: #f1e7ef; }
+.doc a { color: #b3263b; font-weight: 650; text-underline-offset: 3px; overflow-wrap: anywhere; }
+
 /* 바닥글 */
 .foot { background: var(--plum-deep); color: #ecd3e3; font-size: .95rem; }
 .foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; padding-block: 34px; }
@@ -177,7 +204,9 @@ dialog button { display: block; min-height: 44px; margin: 8px 8px 8px auto; padd
 @media (max-width: 1000px) {
   .flow { grid-template-columns: 1fr 1fr; }
   .flow li:last-child { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; grid-template-rows: auto; align-items: center; gap: clamp(24px, 3.4vw, 48px); }
-  .duo, .daily .duo, .faq { grid-template-columns: 1fr; }
+  .duo, .daily .duo, .faq, .policy { grid-template-columns: 1fr; }
+  .side { position: static; }
+  .toc { display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px; }
   .daily .pair { order: 2; }
   .small { grid-template-columns: 1fr 1fr; }
 }
@@ -198,7 +227,7 @@ dialog button { display: block; min-height: 44px; margin: 8px 8px 8px auto; padd
   .desk .phone { right: 4px; bottom: 26px; width: 31%; border-width: 4px; border-radius: 20px; }
   .dial { display: grid; gap: 0; max-width: 62%; }
   .dial input { width: 100%; }
-  .flow, .flow li:last-child, .facts, .small { grid-template-columns: 1fr; }
+  .flow, .flow li:last-child, .facts, .small, .toc { grid-template-columns: 1fr; }
   .stage { height: 380px; }
   .pair { gap: 12px; }
   .says li { grid-template-columns: 1fr; }

@@ -5,184 +5,237 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>개인정보처리방침 (Privacy Policy) — 바탕화면 달력 (Desktop Calendar)</title>
   <meta name="description" content="바탕화면 달력(Desktop Calendar) 개인정보처리방침 및 Google API 사용자 데이터 보호 정책 (Privacy Policy).">
+  <meta name="theme-color" content="#a9dcee">
+  <link rel="canonical" href="https://mydeskcal.xyz/privacy">
   <link rel="icon" type="image/png" href="/icon.png">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="/home.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="/">
-        <img src="/icon.png" alt="바탕화면 달력 아이콘" width="34" height="34">
-        <span>바탕화면 달력 (Desktop Calendar)</span>
-      </a>
-      <nav class="nav" aria-label="주요 메뉴">
-        <a href="/">홈</a>
-        <a href="/privacy" aria-current="page">개인정보처리방침 (Privacy)</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/icon.png" alt="" width="34" height="34">바탕화면 달력</a>
+      <nav aria-label="주요 메뉴">
+        <a href="/#drive">드라이브 연동</a>
+        <a href="/#daily">급식·날씨</a>
+        <a href="/#mobile">휴대폰</a>
+        <a class="keep" href="/#install">설치</a>
+        <a href="/privacy" aria-current="page">개인정보처리방침</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <div class="container">
-      <div class="doc-header">
-        <h1>바탕화면 달력 개인정보처리방침 (Privacy Policy)</h1>
-        <p class="doc-meta">최종 수정일: 2026년 12월 21일 · Last Updated: December 21, 2026</p>
-      </div>
-
-      <article class="card doc-card">
-        <h2>1. 서비스 소개</h2>
-        <p>
-          바탕화면 달력(Desktop Calendar)은 Windows PC 및 Android 모바일 기기에서 사용자의 Google 캘린더 일정과
-          Google 할 일(Tasks)을 바탕화면 및 홈 화면 위젯에 표시하고, 직접 추가·수정·삭제할 수 있는 무료 일정 관리 애플리케이션입니다.
-        </p>
-
-        <h2>2. 액세스하는 Google 사용자 데이터</h2>
-        <p>본 앱은 사용자가 Google 계정으로 로그인하고 명시적으로 동의한 경우에 한하여 다음 권한에 액세스합니다.</p>
-        <ul>
-          <li>
-            <strong>Google Calendar API</strong> (<code>https://www.googleapis.com/auth/calendar</code>):
-            캘린더 목록 및 일정의 조회, 생성, 수정, 삭제 및 동기화
-          </li>
-          <li>
-            <strong>Google Tasks API</strong> (<code>https://www.googleapis.com/auth/tasks</code>):
-            할 일 목록의 조회, 생성, 수정, 완료 처리 및 삭제
-          </li>
-          <li>
-            <strong>Google Drive API</strong> (<code>https://www.googleapis.com/auth/drive.file</code>, 선택 기능):
-            사용자가 일정에 직접 첨부한 파일을 사용자 본인의 Google Drive(<strong>내 드라이브 &gt; 바탕화면 달력 첨부파일</strong> 폴더)에 업로드하고 연결
-          </li>
-        </ul>
-
-        <h2>3. 데이터 사용 목적</h2>
-        <p>
-          수집·접근된 데이터는 오직 사용자 본인의 기기(PC/스마트폰) 화면에 일정과 할 일을 표시하고
-          Google 계정과 실시간 동기화하는 핵심 기능 제공 목적으로만 사용됩니다.
-          광고, 마케팅, 프로필 분석 또는 AI/ML 모델 학습 목적으로는 절대 사용하지 않습니다.
-        </p>
-
-        <h2>4. 데이터 공유 및 제3자 제공</h2>
-        <p>
-          본 앱은 별도의 개발자 서버를 운영하지 않으며, 사용자의 Google 계정 정보, 일정, 할 일, 첨부파일 데이터를
-          개발자나 제3자에게 절대 판매, 전송, 저장 또는 공유하지 않습니다.
-        </p>
-        <p>
-          (날씨·미세먼지 및 학교 급식 조회 기능 사용 시에는 개인 계정 정보 없이 사용자가 설정한 지역 좌표 또는 학교명만
-          각각 Open-Meteo / 나이스(NEIS) 공공 API로 전송됩니다.)
-        </p>
-
-        <h2>5. 데이터 보관, 보호 및 삭제(권한 철회)</h2>
-        <ul>
-          <li>모든 데이터 통신은 HTTPS(TLS) 암호화 연결을 통해 사용자 기기와 Google 서버 간에 직접 이루어집니다.</li>
-          <li>로그인 토큰 및 오프라인 캐시는 사용자 기기 내부(로컬)에만 저장됩니다.</li>
-          <li>
-            사용자는 앱 내에서 로그아웃하거나 앱을 삭제하여 기기에 저장된 모든 로컬 데이터를 즉시 삭제할 수 있으며,
-            언제든지 Google 계정 권한 관리 페이지(<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>)에서
-            본 앱의 액세스 권한을 철회할 수 있습니다.
-          </li>
-        </ul>
-
-        <h2>6. Google API 서비스 사용자 데이터 정책 준수</h2>
-        <p>
-          본 앱이 Google API로부터 수신한 정보의 사용 및 다른 앱으로의 전송은 제한적 사용(Limited Use) 요구사항을 포함한
-          <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">
-            Google API 서비스 사용자 데이터 정책(Google API Services User Data Policy)
-          </a>을 준수합니다.
-        </p>
-
-        <h2>7. 문의처</h2>
-        <ul>
-          <li>제작자: 우진쌤</li>
-          <li>이메일: <a href="mailto:asd3945560@gmail.com">asd3945560@gmail.com</a></li>
-          <li>공식 홈페이지: <a href="https://mydeskcal.xyz/">https://mydeskcal.xyz/</a></li>
-        </ul>
-
-        <hr class="lang-divider">
-
-        <div lang="en">
-          <h2>Privacy Policy — Desktop Calendar ("바탕화면 달력")</h2>
-          <p><strong>Last Updated:</strong> December 21, 2026</p>
-
-          <h2>1. Overview</h2>
-          <p>
-            Desktop Calendar ("바탕화면 달력") is a free calendar application for Windows PC and Android mobile devices
-            that displays users' Google Calendar events and Google Tasks on desktop and home screen widgets and allows
-            users to manage them directly.
-          </p>
-
-          <h2>2. Google User Data Accessed</h2>
-          <p>Only after the user signs in with Google and grants explicit consent, the app accesses:</p>
-          <ul>
-            <li>
-              <strong>Google Calendar API</strong> (<code>https://www.googleapis.com/auth/calendar</code>):
-              To view, create, edit, reschedule, and delete calendar events.
-            </li>
-            <li>
-              <strong>Google Tasks API</strong> (<code>https://www.googleapis.com/auth/tasks</code>):
-              To view, create, edit, complete, and delete tasks.
-            </li>
-            <li>
-              <strong>Google Drive API</strong> (<code>https://www.googleapis.com/auth/drive.file</code>, optional):
-              Solely to upload and link files explicitly chosen by the user as event attachments into their own Google Drive folder
-              (<strong>My Drive &gt; 바탕화면 달력 첨부파일</strong>).
-            </li>
-          </ul>
-
-          <h2>3. How Data Is Used</h2>
-          <p>
-            Google user data is used solely to display and synchronize schedules and tasks directly on the user's own device.
-            We never use user data for advertising, analytics, profiling, or training AI/ML models.
-          </p>
-
-          <h2>4. Data Sharing and Disclosure</h2>
-          <p>
-            Desktop Calendar operates without any backend developer server. We NEVER collect, store, sell, transfer,
-            or share Google user data with the developer or any third parties.
-          </p>
-          <p>
-            (Optional weather and Korean school meal features send only the user-selected location coordinates or school
-            name—never personal or Google account information—to Open-Meteo and NEIS public APIs.)
-          </p>
-
-          <h2>5. Data Storage, Security, Retention &amp; Deletion</h2>
-          <ul>
-            <li>All data is transmitted directly between the user's device and Google servers over encrypted HTTPS (TLS) connections.</li>
-            <li>Authentication tokens and offline cache are stored strictly locally on the user's device.</li>
-            <li>
-              Users can delete all locally stored data at any time by signing out or uninstalling the app, and can revoke
-              Google account access anytime at
-              <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>.
-            </li>
-          </ul>
-
-          <h2>6. Google API Services User Data Policy (Limited Use)</h2>
-          <div class="callout">
-            Desktop Calendar's use and transfer to any other app of information received from Google APIs will adhere to the
-            <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">
-              Google API Services User Data Policy
-            </a>, including the Limited Use requirements.
-          </div>
-
-          <h2>7. Contact</h2>
-          <ul>
-            <li>Developer: 우진쌤</li>
-            <li>Email: <a href="mailto:asd3945560@gmail.com">asd3945560@gmail.com</a></li>
-            <li>Homepage: <a href="https://mydeskcal.xyz/">https://mydeskcal.xyz/</a></li>
-          </ul>
+    <section class="hero calm">
+      <div class="wrap">
+        <p class="appname">바탕화면 달력 (Desktop Calendar)</p>
+        <h1>개인정보처리방침 <span class="nb">(Privacy Policy)</span></h1>
+        <p class="lead">일정과 파일은 내 기기와 Google 서버 사이에서만 오갑니다. 개발자는 볼 수 없습니다.</p>
+        <p class="note">최종 수정일: 2026년 12월 21일 · Last Updated: December 21, 2026</p>
+        <div class="acts">
+          <a class="btn sub" href="#ko">한국어 전문</a>
+          <a class="btn sub" href="#en" lang="en">Read in English</a>
         </div>
-      </article>
-    </div>
+      </div>
+    </section>
+
+    <section class="drive brief" aria-label="한눈에 보기">
+      <div class="wrap">
+        <ul class="facts">
+          <li><strong>개발자 서버가 없습니다</strong>계정 정보, 일정, 할 일, 첨부파일을 개발자가 받거나 저장하지 않습니다.</li>
+          <li><strong>광고와 AI 학습에 쓰지 않습니다</strong>내 화면에 일정을 보여 주고 Google 계정과 맞추는 데만 씁니다.</li>
+          <li><strong>권한은 언제든 거둘 수 있습니다</strong>로그인 정보는 내 기기에만 저장되고, 앱의 접근 권한은 Google 계정에서 바로 철회합니다.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band" id="ko">
+      <div class="wrap policy">
+        <div class="side">
+          <h2>처리방침 전문</h2>
+          <ol class="toc">
+            <li><a href="#service">1. 서비스 소개</a></li>
+            <li><a href="#data">2. 액세스하는 Google 사용자 데이터</a></li>
+            <li><a href="#purpose">3. 데이터 사용 목적</a></li>
+            <li><a href="#sharing">4. 데이터 공유 및 제3자 제공</a></li>
+            <li><a href="#storage">5. 데이터 보관, 보호 및 삭제(권한 철회)</a></li>
+            <li><a href="#limited-use">6. Google API 서비스 사용자 데이터 정책 준수</a></li>
+            <li><a href="#contact">7. 문의처</a></li>
+          </ol>
+        </div>
+        <article class="doc">
+          <section id="service">
+            <h3>1. 서비스 소개</h3>
+            <p>
+              바탕화면 달력(Desktop Calendar)은 Windows PC 및 Android 모바일 기기에서 사용자의 Google 캘린더 일정과
+              Google 할 일(Tasks)을 바탕화면 및 홈 화면 위젯에 표시하고, 직접 추가·수정·삭제할 수 있는 무료 일정 관리 애플리케이션입니다.
+            </p>
+          </section>
+          <section id="data">
+            <h3>2. 액세스하는 Google 사용자 데이터</h3>
+            <p>본 앱은 사용자가 Google 계정으로 로그인하고 명시적으로 동의한 경우에 한하여 다음 권한에 액세스합니다.</p>
+            <ul class="scopes">
+              <li>
+                <strong>Google Calendar API</strong> (<code>https://www.googleapis.com/auth/calendar</code>):
+                캘린더 목록 및 일정의 조회, 생성, 수정, 삭제 및 동기화
+              </li>
+              <li>
+                <strong>Google Tasks API</strong> (<code>https://www.googleapis.com/auth/tasks</code>):
+                할 일 목록의 조회, 생성, 수정, 완료 처리 및 삭제
+              </li>
+              <li>
+                <strong>Google Drive API</strong> (<code>https://www.googleapis.com/auth/drive.file</code>, 선택 기능):
+                사용자가 일정에 직접 첨부한 파일을 사용자 본인의 Google Drive(<strong>내 드라이브 &gt; 바탕화면 달력 첨부파일</strong> 폴더)에 업로드하고 연결
+              </li>
+            </ul>
+          </section>
+          <section id="purpose">
+            <h3>3. 데이터 사용 목적</h3>
+            <p>
+              수집·접근된 데이터는 오직 사용자 본인의 기기(PC/스마트폰) 화면에 일정과 할 일을 표시하고
+              Google 계정과 실시간 동기화하는 핵심 기능 제공 목적으로만 사용됩니다.
+              광고, 마케팅, 프로필 분석 또는 AI/ML 모델 학습 목적으로는 절대 사용하지 않습니다.
+            </p>
+          </section>
+          <section id="sharing">
+            <h3>4. 데이터 공유 및 제3자 제공</h3>
+            <p>
+              본 앱은 별도의 개발자 서버를 운영하지 않으며, 사용자의 Google 계정 정보, 일정, 할 일, 첨부파일 데이터를
+              개발자나 제3자에게 절대 판매, 전송, 저장 또는 공유하지 않습니다.
+            </p>
+            <p>
+              (날씨·미세먼지 및 학교 급식 조회 기능 사용 시에는 개인 계정 정보 없이 사용자가 설정한 지역 좌표 또는 학교명만
+              각각 Open-Meteo / 나이스(NEIS) 공공 API로 전송됩니다.)
+            </p>
+          </section>
+          <section id="storage">
+            <h3>5. 데이터 보관, 보호 및 삭제(권한 철회)</h3>
+            <ul>
+              <li>모든 데이터 통신은 HTTPS(TLS) 암호화 연결을 통해 사용자 기기와 Google 서버 간에 직접 이루어집니다.</li>
+              <li>로그인 토큰 및 오프라인 캐시는 사용자 기기 내부(로컬)에만 저장됩니다.</li>
+              <li>
+                사용자는 앱 내에서 로그아웃하거나 앱을 삭제하여 기기에 저장된 모든 로컬 데이터를 즉시 삭제할 수 있으며,
+                언제든지 Google 계정 권한 관리 페이지(<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>)에서
+                본 앱의 액세스 권한을 철회할 수 있습니다.
+              </li>
+            </ul>
+          </section>
+          <section id="limited-use">
+            <h3>6. Google API 서비스 사용자 데이터 정책 준수</h3>
+            <p>
+              본 앱이 Google API로부터 수신한 정보의 사용 및 다른 앱으로의 전송은 제한적 사용(Limited Use) 요구사항을 포함한
+              <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API 서비스 사용자 데이터 정책(Google API Services User Data Policy)</a>을 준수합니다.
+            </p>
+          </section>
+          <section id="contact">
+            <h3>7. 문의처</h3>
+            <ul>
+              <li>제작자: 우진쌤</li>
+              <li>이메일: <a href="mailto:asd3945560@gmail.com">asd3945560@gmail.com</a></li>
+              <li>공식 홈페이지: <a href="https://mydeskcal.xyz/">https://mydeskcal.xyz/</a></li>
+            </ul>
+          </section>
+        </article>
+      </div>
+    </section>
+
+    <section class="band legal" id="en" lang="en">
+      <div class="wrap policy">
+        <div class="side">
+          <h2>Privacy Policy — Desktop Calendar ("바탕화면 달력")</h2>
+          <p class="note"><strong>Last Updated:</strong> December 21, 2026</p>
+          <ol class="toc">
+            <li><a href="#en-service">1. Overview</a></li>
+            <li><a href="#en-data">2. Google User Data Accessed</a></li>
+            <li><a href="#en-purpose">3. How Data Is Used</a></li>
+            <li><a href="#en-sharing">4. Data Sharing and Disclosure</a></li>
+            <li><a href="#en-storage">5. Data Storage, Security, Retention &amp; Deletion</a></li>
+            <li><a href="#en-limited-use">6. Google API Services User Data Policy (Limited Use)</a></li>
+            <li><a href="#en-contact">7. Contact</a></li>
+          </ol>
+        </div>
+        <article class="doc">
+          <section id="en-service">
+            <h3>1. Overview</h3>
+            <p>
+              Desktop Calendar ("바탕화면 달력") is a free calendar application for Windows PC and Android mobile devices
+              that displays users' Google Calendar events and Google Tasks on desktop and home screen widgets and allows
+              users to manage them directly.
+            </p>
+          </section>
+          <section id="en-data">
+            <h3>2. Google User Data Accessed</h3>
+            <p>Only after the user signs in with Google and grants explicit consent, the app accesses:</p>
+            <ul class="scopes">
+              <li>
+                <strong>Google Calendar API</strong> (<code>https://www.googleapis.com/auth/calendar</code>):
+                To view, create, edit, reschedule, and delete calendar events.
+              </li>
+              <li>
+                <strong>Google Tasks API</strong> (<code>https://www.googleapis.com/auth/tasks</code>):
+                To view, create, edit, complete, and delete tasks.
+              </li>
+              <li>
+                <strong>Google Drive API</strong> (<code>https://www.googleapis.com/auth/drive.file</code>, optional):
+                Solely to upload and link files explicitly chosen by the user as event attachments into their own Google Drive folder
+                (<strong>My Drive &gt; 바탕화면 달력 첨부파일</strong>).
+              </li>
+            </ul>
+          </section>
+          <section id="en-purpose">
+            <h3>3. How Data Is Used</h3>
+            <p>
+              Google user data is used solely to display and synchronize schedules and tasks directly on the user's own device.
+              We never use user data for advertising, analytics, profiling, or training AI/ML models.
+            </p>
+          </section>
+          <section id="en-sharing">
+            <h3>4. Data Sharing and Disclosure</h3>
+            <p>
+              Desktop Calendar operates without any backend developer server. We NEVER collect, store, sell, transfer,
+              or share Google user data with the developer or any third parties.
+            </p>
+            <p>
+              (Optional weather and Korean school meal features send only the user-selected location coordinates or school
+              name—never personal or Google account information—to Open-Meteo and NEIS public APIs.)
+            </p>
+          </section>
+          <section id="en-storage">
+            <h3>5. Data Storage, Security, Retention &amp; Deletion</h3>
+            <ul>
+              <li>All data is transmitted directly between the user's device and Google servers over encrypted HTTPS (TLS) connections.</li>
+              <li>Authentication tokens and offline cache are stored strictly locally on the user's device.</li>
+              <li>
+                Users can delete all locally stored data at any time by signing out or uninstalling the app, and can revoke
+                Google account access anytime at
+                <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>.
+              </li>
+            </ul>
+          </section>
+          <section id="en-limited-use">
+            <h3>6. Google API Services User Data Policy (Limited Use)</h3>
+            <p>
+              Desktop Calendar's use and transfer to any other app of information received from Google APIs will adhere to the
+              <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.
+            </p>
+          </section>
+          <section id="en-contact">
+            <h3>7. Contact</h3>
+            <ul>
+              <li>Developer: 우진쌤</li>
+              <li>Email: <a href="mailto:asd3945560@gmail.com">asd3945560@gmail.com</a></li>
+              <li>Homepage: <a href="https://mydeskcal.xyz/">https://mydeskcal.xyz/</a></li>
+            </ul>
+          </section>
+        </article>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>바탕화면 달력 (Desktop Calendar)</strong> · 제작: <strong>우진쌤</strong> · 문의:
-        <a href="mailto:asd3945560@gmail.com">asd3945560@gmail.com</a>
-      </div>
-      <div class="footer-links">
-        <a href="https://mydeskcal.xyz/">홈페이지</a>
-        <a href="https://mydeskcal.xyz/privacy">개인정보처리방침 (Privacy Policy)</a>
-      </div>
+  <footer class="foot">
+    <div class="wrap">
+      <div><strong>바탕화면 달력 (Desktop Calendar)</strong><span>제작 우진쌤</span><span>문의 <a href="mailto:asd3945560@gmail.com">asd3945560@gmail.com</a></span></div>
+      <div><a href="https://mydeskcal.xyz/">홈페이지</a><a href="https://mydeskcal.xyz/privacy">개인정보처리방침 (Privacy Policy)</a></div>
     </div>
   </footer>
 </body>
