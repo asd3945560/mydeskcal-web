@@ -1,7 +1,7 @@
 {
-  "version": "3.3.9",
-  "notes": "밝은 배경 테마에서 새로고침·고정 아이콘, D-Day 글자, 창 크기 조절 표시가 보이지 않던 문제 해결\n학교·날씨·급식·D-Day 배지가 많을 때 상단 버튼 글자가 잘리던 문제 해결 (좁은 창에서도 겹치지 않게 자동으로 줄어듦)\n음력 30일 일정의 매년(음력) 반복이 일부 해에 빠지던 문제 해결 (그 달이 29일까지면 29일에 표시. 이미 만든 반복은 지우고 다시 만들어 주세요)\n달력에 윤달 표시 추가 (예: 윤6.1)",
+  "version": "3.3.10",
+  "notes": "안드로이드 앱이 Google Play에 정식 출시되었습니다. 테스터 가입 없이 바로 설치할 수 있습니다\n상단 '모바일 앱' 버튼의 설치 안내를 QR 코드 하나로 바꿨습니다\n비공개 테스트에 참여했던 분은 앱을 지우지 말고 Play 스토어에서 업데이트해 주세요",
   "sha256": "0ac159a737e651a2b6f0f0d2b6f047ec112f8e36192fe0db1d7cb246090e4941",
   "installer_url": "https://github.com/asd3945560/mydeskcal-web/releases/latest/download/DesktopCalendarSetup.exe",
-  "installer_sha256": "edd0833fb6ef11b6a1f5d897651ae5d76cd989458b6f814b04e76409ea17d855"
+  "installer_sha256": "617683893141c184a9caad412c3cad10391613851b1da2a973009d6d72c6aa77"
 }
